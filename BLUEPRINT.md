@@ -15,6 +15,22 @@
 
 ---
 
+## Contents
+
+- [Phase 0 — Choose Your Persona & Theme](#phase-0--choose-your-persona--theme)
+- [Phase 1 — The Brain (CLAUDE.md operating core)](#phase-1--the-brain-claudemd-operating-core)
+- [Phase 2 — The Memory Bank](#phase-2--the-memory-bank)
+- [Phase 3 — The Brain View (Obsidian, ~10 minutes)](#phase-3--the-brain-view-obsidian-10-minutes)
+- [Phase 4 — The Voice (local push-to-talk, ~one session)](#phase-4--the-voice-local-push-to-talk-one-session)
+- [Phase 5 — Mission Control (the dashboard)](#phase-5--mission-control-the-dashboard)
+- [Operating Principles](#operating-principles-bake-these-in-they-matter-more-than-the-tech)
+- [Phase 6 — Zero-Token Voice Commands (built in v1.1)](#phase-6--zero-token-voice-commands-built-in-v11)
+- [Cost Discipline](#cost-discipline-learned-the-hard-way--day-7-plan-limit-hit)
+- [The Suite Workflow](#the-suite-workflow-batch-production-added-v14)
+- [Extension Ideas](#extension-ideas-the-build-off-of-this-list)
+
+---
+
 ## THE PROMPT (paste from here down into Claude Code)
 
 I want to build a persistent personal AI assistant system on Claude Code — my
