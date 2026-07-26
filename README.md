@@ -26,6 +26,10 @@ It also documents its own evolution honestly (v1.0 → v1.4, changelog included)
 
 Open a Claude Code session in a new project folder, paste everything from "THE PROMPT" onward in `BLUEPRINT.md`, and follow along — it will ask you clarifying questions at each phase (your name for the assistant, your theme, your communication style) rather than assuming.
 
+## Automated checks
+
+A GitHub Actions workflow (`.github/workflows/check-links.yml`) runs on every push and pull request to verify that every markdown link in `BLUEPRINT.md` and `README.md` resolves — internal anchor links actually exist in the document, and external links return a non-error status.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
